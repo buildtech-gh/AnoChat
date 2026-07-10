@@ -16,13 +16,13 @@ Anonymous, real-time, end-to-end encrypted chat rooms. No accounts. No logs. No 
 
 ## Features
 
-- 🔑 6-digit room keys — no usernames, no sign-up
-- 🔒 End-to-end encrypted (AES-GCM via SubtleCrypto)
-- ⚡ Real-time via WebSocket
-- 👥 Live presence (user count per room)
-- 🧹 Rooms auto-delete after 7 days of inactivity
-- 📵 Server never sees plaintext — only encrypted blobs
-- 🚫 No IPs, no device IDs, no logs of any content
+-  6-digit room keys — no usernames, no sign-up
+-  End-to-end encrypted (AES-GCM via SubtleCrypto)
+-  Real-time via WebSocket
+-  Live presence (user count per room)
+-  Rooms auto-delete after 7 days of inactivity
+-  Server never sees plaintext — only encrypted blobs
+-  No IPs, no device IDs, no logs of any content
 
 ---
 
