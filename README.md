@@ -1,4 +1,4 @@
-# AnoChat 💬
+# AnoChat 
 
 Anonymous, real-time, end-to-end encrypted chat rooms. No accounts. No logs. No identity.
 
@@ -128,10 +128,10 @@ npm run dev                # watch mode
 
 | Component | Status |
 |---|---|
-| Frontend UI | ✅ Complete |
-| Backend (WS + Redis) | ✅ Complete |
-| Crypto adapter | 🔧 In progress |
-| Frontend ↔ Backend integration | 🔧 In progress |
+| Frontend UI |  Complete |
+| Backend (WS + Redis) |  Complete |
+| Crypto adapter |  In progress |
+| Frontend ↔ Backend integration |  In progress |
 
 ---
 
